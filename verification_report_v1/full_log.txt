@@ -1,0 +1,500 @@
+=== Debug Test Log ===
+Session ID: 20260131_141441
+Timestamp: 2026-01-31 06:48:53 +0000
+
+[14:18:14] 📁 Created log directory: /Volumes/A_SSD_2TB/DebugTestLogs/20260131_141441
+[14:18:14] 📋 Validating user-provided files...
+[14:18:14]    Folder: /Volumes/A002/A002
+[14:18:14] 
+T2: 監査モード 検証:
+[14:18:14] ✅ 検証成功
+ファイル数: 10
+合計サイズ: 131.71 GB
+最大ファイル: A002_01271826_C002.braw (15.46 GB)
+
+[14:18:14] ✅ All validations passed
+
+[14:18:14] 🚀 Starting test session
+[14:18:14]    Destination: /Volumes/A_SSD_2TB
+[14:18:14]    File Source: User-Provided
+[14:18:14]    Tests: T2: 監査モード
+[14:18:14] ▶️ Running T2: 監査モード
+[14:18:14] 🔁 Starting T2 Audit Mode: Full Audit (3回)
+[14:18:14]    Tools: Master Copy (Fast Verify), rsync, cp
+[14:18:14] 
+📊 Collecting system environment information...
+[14:18:17]    OS: macOS Version 14.8.0 (Build 23J21)
+[14:18:17]    CPU: Apple M3 Max
+[14:18:17]    Machine: Apple Silicon
+[14:18:17]    Dest Drive: SHGP31-2000GM (apfs, PCI-Express)
+[14:18:17] 📦 Using user-provided folder...
+[14:18:17]    Files: 10
+[14:18:17]    Total size: 131.71 GB
+[14:18:17]    Source Drive: AV PRO CFexpress (hfs, PCI-Express)
+[14:18:17] 
+▶️  Set 1/3
+[14:18:17]    Collecting tool versions...
+[14:18:18]       Master Copy: 0.8.0-beta
+[14:18:18]          Engine: N/A
+[14:18:18]          CLI:    N/A
+[14:18:18]          App:    N/A
+[14:18:18]       rsync: rsync  version 2.6.9  protocol version 29
+[14:18:18]       cp: BSD cp
+[14:18:18]       xxhsum: xxhsum 0.8.3 by Yann Collet 
+[14:18:18]    Computing source hash (xxhsum)...
+[14:18:18]       [DEBUG] Folder: /Volumes/A002/A002
+[14:18:18]       [DEBUG] Total files: 10, Skipped MHL: 0, Skipped hidden: 1
+[14:18:18]       [DEBUG] First files: A002_01271819_C001.braw, A002_01271826_C002.braw, A002_01271832_C003.braw
+[14:18:18]       [DEBUG] Last files: A002_01271852_C008.braw, A002_01271856_C009.braw, A002_01271902_C010.braw
+[14:18:30] 40b536cfa96c2a601d70f403a3f6b856  /Volumes/A002/A002/A002_01271819_C001.braw
+[14:18:42] d3324dd4f6ac98db88c1cb692cbc0344  /Volumes/A002/A002/A002_01271826_C002.braw
+[14:18:43] d2f690d82f8a24d847c318d422dad3c9  /Volumes/A002/A002/A002_01271832_C003.braw
+[14:18:56] fd83d4b70a56aca5bb0b07cabc4679ee  /Volumes/A002/A002/A002_01271832_C004.braw
+[14:19:07] fd4154e398ab11d811e92a43d174ff92  /Volumes/A002/A002/A002_01271838_C005.braw
+[14:19:17] 144c3eef691f46a6c71bfd4bc2d1e7e2  /Volumes/A002/A002/A002_01271842_C006.braw
+[14:19:27] 00eface30da33fb53d83be58bac3af60  /Volumes/A002/A002/A002_01271847_C007.braw
+[14:19:38] 33f104c2ee1f5941e2dc45a023e76301  /Volumes/A002/A002/A002_01271852_C008.braw
+[14:19:50] 6115ed4dbe91bb004a18b737057d36ff  /Volumes/A002/A002/A002_01271856_C009.braw
+[14:20:02] e8a5bead3b5f5d6009efd501670f9774  /Volumes/A002/A002/A002_01271902_C010.braw
+[14:20:02]       [DEBUG] Hash list saved: /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/hash_debug_A002_0126E555.txt
+[14:20:02] 9d8d40332ad8c1be8d070029fa7a6cbe  /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/xxhsum_temp_8C0E4779-9A2A-4DAC-ADCB-AE17DA88409B.txt
+[14:20:02]       [DEBUG] Final hash: 9d8d40332ad8c1be8d070029fa7a6cbe
+[14:20:02]       Source hash: 9d8d40332ad8c1be...
+[14:20:02]    🔵 Master Copy CLI (Deep Verify)
+[14:20:02]    🔵 Running Master Copy CLI (Deep Verify)...
+[14:20:02] ╔══════════════════════════════════════════════════════════╗
+[14:20:02] ║              Master Copy CLI (v0.8.0-beta)                    ║
+[14:20:02] ╠══════════════════════════════════════════════════════════╣
+[14:20:03] ║  Usage: MasterCopyCLI <source> <destination>             ║
+[14:20:03] ║                                                          ║
+[14:20:03] ║  Options:                                                ║
+[14:20:03] ║    --fast           Fast Copy mode (no verification)     ║
+[14:20:03] ║    --md5            Use MD5 instead of xxHash128         ║
+[14:20:03] ║    --concurrency N  Set parallel copy count (1-8)        ║
+[14:20:03] ║    --disk ssd|hdd   Force disk mode (default: auto)      ║
+[14:20:03] ║    --no-retry       Disable auto retry on failure        ║
+[14:20:03] ║    --help           Show this help                       ║
+[14:20:03] ╚══════════════════════════════════════════════════════════╝
+[14:20:03] 
+[14:20:03] 📋 Copy Configuration:
+[14:20:03]    Source:      /Volumes/A002/A002
+[14:20:03]    Destination: /Volumes/A_SSD_2TB/DebugTest_T2_set1_mastercopy
+[14:20:03]    Mode:        Verified
+[14:20:03]    Hash:        xxHash128
+[14:20:03]    Disk:        🟢 SSD detected (Auto Detect)
+[14:20:03]    Concurrency: 4 parallel
+[14:20:03]    Retry:       3 attempts
+[14:20:03] 
+[14:22:32] 
+[14:22:32] 
+[14:22:32] ════════════════════════════════════════════════════════════
+[14:22:32] ✅ Copy Completed Successfully!
+[14:22:32] ════════════════════════════════════════════════════════════
+[14:22:32] 
+[14:22:32]    📊 Summary:
+[14:22:32]       Files:     10
+[14:22:32]       Total:     141.4 GB
+[14:22:32]       Duration:  149.51 seconds
+[14:22:32]       Speed:     945.9 MB/s
+[14:22:32]       MHL:       master_copy_2026-01-31T05-22-32Z.mhl
+[14:22:32]       Verified:  ✅ All files verified
+[14:22:32] 
+[14:22:32]       Duration: 149.55s
+[14:22:32]       Speed: 901.9 MB/s
+[14:22:32]       Verifying with xxhsum...
+[14:22:32]       [DEBUG] Skipped MHL: master_copy_2026-01-31T05-22-32Z.mhl
+[14:22:32]       [DEBUG] Folder: /Volumes/A_SSD_2TB/DebugTest_T2_set1_mastercopy
+[14:22:32]       [DEBUG] Total files: 10, Skipped MHL: 1, Skipped hidden: 0
+[14:22:32]       [DEBUG] First files: A002/A002_01271819_C001.braw, A002/A002_01271826_C002.braw, A002/A002_01271832_C003.braw
+[14:22:32]       [DEBUG] Last files: A002/A002_01271852_C008.braw, A002/A002_01271856_C009.braw, A002/A002_01271902_C010.braw
+[14:22:37] 40b536cfa96c2a601d70f403a3f6b856  /Volumes/A_SSD_2TB/DebugTest_T2_set1_mastercopy/A002/A002_01271819_C001.braw
+[14:22:43] d3324dd4f6ac98db88c1cb692cbc0344  /Volumes/A_SSD_2TB/DebugTest_T2_set1_mastercopy/A002/A002_01271826_C002.braw
+[14:22:43] d2f690d82f8a24d847c318d422dad3c9  /Volumes/A_SSD_2TB/DebugTest_T2_set1_mastercopy/A002/A002_01271832_C003.braw
+[14:22:48] fd83d4b70a56aca5bb0b07cabc4679ee  /Volumes/A_SSD_2TB/DebugTest_T2_set1_mastercopy/A002/A002_01271832_C004.braw
+[14:22:53] fd4154e398ab11d811e92a43d174ff92  /Volumes/A_SSD_2TB/DebugTest_T2_set1_mastercopy/A002/A002_01271838_C005.braw
+[14:22:58] 144c3eef691f46a6c71bfd4bc2d1e7e2  /Volumes/A_SSD_2TB/DebugTest_T2_set1_mastercopy/A002/A002_01271842_C006.braw
+[14:23:03] 00eface30da33fb53d83be58bac3af60  /Volumes/A_SSD_2TB/DebugTest_T2_set1_mastercopy/A002/A002_01271847_C007.braw
+[14:23:07] 33f104c2ee1f5941e2dc45a023e76301  /Volumes/A_SSD_2TB/DebugTest_T2_set1_mastercopy/A002/A002_01271852_C008.braw
+[14:23:13] 6115ed4dbe91bb004a18b737057d36ff  /Volumes/A_SSD_2TB/DebugTest_T2_set1_mastercopy/A002/A002_01271856_C009.braw
+[14:23:18] e8a5bead3b5f5d6009efd501670f9774  /Volumes/A_SSD_2TB/DebugTest_T2_set1_mastercopy/A002/A002_01271902_C010.braw
+[14:23:18]       [DEBUG] Hash list saved: /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/hash_debug_DebugTest_T2_set1_mastercopy_7C76DCD7.txt
+[14:23:18] 9d8d40332ad8c1be8d070029fa7a6cbe  /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/xxhsum_temp_1AB4A71C-ABF0-4A72-A999-D31FDF45DC43.txt
+[14:23:18]       [DEBUG] Final hash: 9d8d40332ad8c1be8d070029fa7a6cbe
+[14:23:18]       ✅ Hash match (xxhsum)
+[14:23:18]       🗑️  Cleaning up Master Copy destination...
+[14:23:19]       💾 Releasing memory cache...
+[14:23:22]    🟡 rsync
+[14:23:22]    🟡 Running rsync...
+[14:45:17]       Duration: 1315.14s
+[14:45:17]       Speed: 102.6 MB/s
+[14:45:17]       Verifying with xxhsum...
+[14:45:17]       [DEBUG] Folder: /Volumes/A_SSD_2TB/DebugTest_T2_set1_rsync
+[14:45:17]       [DEBUG] Total files: 10, Skipped MHL: 0, Skipped hidden: 1
+[14:45:17]       [DEBUG] First files: A002/A002_01271819_C001.braw, A002/A002_01271826_C002.braw, A002/A002_01271832_C003.braw
+[14:45:17]       [DEBUG] Last files: A002/A002_01271852_C008.braw, A002/A002_01271856_C009.braw, A002/A002_01271902_C010.braw
+[14:45:23] 40b536cfa96c2a601d70f403a3f6b856  /Volumes/A_SSD_2TB/DebugTest_T2_set1_rsync/A002/A002_01271819_C001.braw
+[14:45:28] d3324dd4f6ac98db88c1cb692cbc0344  /Volumes/A_SSD_2TB/DebugTest_T2_set1_rsync/A002/A002_01271826_C002.braw
+[14:45:28] d2f690d82f8a24d847c318d422dad3c9  /Volumes/A_SSD_2TB/DebugTest_T2_set1_rsync/A002/A002_01271832_C003.braw
+[14:45:34] fd83d4b70a56aca5bb0b07cabc4679ee  /Volumes/A_SSD_2TB/DebugTest_T2_set1_rsync/A002/A002_01271832_C004.braw
+[14:45:38] fd4154e398ab11d811e92a43d174ff92  /Volumes/A_SSD_2TB/DebugTest_T2_set1_rsync/A002/A002_01271838_C005.braw
+[14:45:43] 144c3eef691f46a6c71bfd4bc2d1e7e2  /Volumes/A_SSD_2TB/DebugTest_T2_set1_rsync/A002/A002_01271842_C006.braw
+[14:45:48] 00eface30da33fb53d83be58bac3af60  /Volumes/A_SSD_2TB/DebugTest_T2_set1_rsync/A002/A002_01271847_C007.braw
+[14:45:53] 33f104c2ee1f5941e2dc45a023e76301  /Volumes/A_SSD_2TB/DebugTest_T2_set1_rsync/A002/A002_01271852_C008.braw
+[14:45:58] 6115ed4dbe91bb004a18b737057d36ff  /Volumes/A_SSD_2TB/DebugTest_T2_set1_rsync/A002/A002_01271856_C009.braw
+[14:46:03] e8a5bead3b5f5d6009efd501670f9774  /Volumes/A_SSD_2TB/DebugTest_T2_set1_rsync/A002/A002_01271902_C010.braw
+[14:46:03]       [DEBUG] Hash list saved: /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/hash_debug_DebugTest_T2_set1_rsync_A2F70E68.txt
+[14:46:03] 9d8d40332ad8c1be8d070029fa7a6cbe  /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/xxhsum_temp_A1671058-0951-49C6-B965-D8676DC42283.txt
+[14:46:03]       [DEBUG] Final hash: 9d8d40332ad8c1be8d070029fa7a6cbe
+[14:46:03]       ✅ Hash match (xxhsum) - verification took 45.94s
+[14:46:03]       🗑️  Cleaning up rsync destination...
+[14:46:04]       💾 Releasing memory cache...
+[14:46:07]    🟢 cp
+[14:46:07]    🟢 Running /bin/cp...
+[14:48:05]       Duration: 118.35s
+[14:48:05]       Speed: 1139.6 MB/s
+[14:48:05]       Verifying with xxhsum...
+[14:48:05]       [DEBUG] Folder: /Volumes/A_SSD_2TB/DebugTest_T2_set1_cp
+[14:48:05]       [DEBUG] Total files: 10, Skipped MHL: 0, Skipped hidden: 1
+[14:48:05]       [DEBUG] First files: A002/A002_01271819_C001.braw, A002/A002_01271826_C002.braw, A002/A002_01271832_C003.braw
+[14:48:05]       [DEBUG] Last files: A002/A002_01271852_C008.braw, A002/A002_01271856_C009.braw, A002/A002_01271902_C010.braw
+[14:48:11] 40b536cfa96c2a601d70f403a3f6b856  /Volumes/A_SSD_2TB/DebugTest_T2_set1_cp/A002/A002_01271819_C001.braw
+[14:48:16] d3324dd4f6ac98db88c1cb692cbc0344  /Volumes/A_SSD_2TB/DebugTest_T2_set1_cp/A002/A002_01271826_C002.braw
+[14:48:16] d2f690d82f8a24d847c318d422dad3c9  /Volumes/A_SSD_2TB/DebugTest_T2_set1_cp/A002/A002_01271832_C003.braw
+[14:48:21] fd83d4b70a56aca5bb0b07cabc4679ee  /Volumes/A_SSD_2TB/DebugTest_T2_set1_cp/A002/A002_01271832_C004.braw
+[14:48:26] fd4154e398ab11d811e92a43d174ff92  /Volumes/A_SSD_2TB/DebugTest_T2_set1_cp/A002/A002_01271838_C005.braw
+[14:48:31] 144c3eef691f46a6c71bfd4bc2d1e7e2  /Volumes/A_SSD_2TB/DebugTest_T2_set1_cp/A002/A002_01271842_C006.braw
+[14:48:36] 00eface30da33fb53d83be58bac3af60  /Volumes/A_SSD_2TB/DebugTest_T2_set1_cp/A002/A002_01271847_C007.braw
+[14:48:40] 33f104c2ee1f5941e2dc45a023e76301  /Volumes/A_SSD_2TB/DebugTest_T2_set1_cp/A002/A002_01271852_C008.braw
+[14:48:46] 6115ed4dbe91bb004a18b737057d36ff  /Volumes/A_SSD_2TB/DebugTest_T2_set1_cp/A002/A002_01271856_C009.braw
+[14:48:51] e8a5bead3b5f5d6009efd501670f9774  /Volumes/A_SSD_2TB/DebugTest_T2_set1_cp/A002/A002_01271902_C010.braw
+[14:48:51]       [DEBUG] Hash list saved: /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/hash_debug_DebugTest_T2_set1_cp_2806E020.txt
+[14:48:51] 9d8d40332ad8c1be8d070029fa7a6cbe  /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/xxhsum_temp_3FF4F67E-C8DB-4F52-A73A-29843B92E3B0.txt
+[14:48:51]       [DEBUG] Final hash: 9d8d40332ad8c1be8d070029fa7a6cbe
+[14:48:51]       ✅ Hash match (xxhsum) - verification took 45.66s
+[14:48:51]       🗑️  Cleaning up cp destination...
+[14:48:52]       💾 Releasing memory cache...
+[14:48:55]    ✅ 3/3 tools succeeded
+[14:48:55]    ✅ Set 1 PASSED
+[14:48:55] 
+▶️  Set 2/3
+[14:48:55]    Collecting tool versions...
+[14:48:56]       Master Copy: 0.8.0-beta
+[14:48:56]          Engine: N/A
+[14:48:56]          CLI:    N/A
+[14:48:56]          App:    N/A
+[14:48:56]       rsync: rsync  version 2.6.9  protocol version 29
+[14:48:56]       cp: BSD cp
+[14:48:56]       xxhsum: xxhsum 0.8.3 by Yann Collet 
+[14:48:56]    Computing source hash (xxhsum)...
+[14:48:56]       [DEBUG] Folder: /Volumes/A002/A002
+[14:48:56]       [DEBUG] Total files: 10, Skipped MHL: 0, Skipped hidden: 1
+[14:48:56]       [DEBUG] First files: A002_01271819_C001.braw, A002_01271826_C002.braw, A002_01271832_C003.braw
+[14:48:56]       [DEBUG] Last files: A002_01271852_C008.braw, A002_01271856_C009.braw, A002_01271902_C010.braw
+[14:49:08] 40b536cfa96c2a601d70f403a3f6b856  /Volumes/A002/A002/A002_01271819_C001.braw
+[14:49:20] d3324dd4f6ac98db88c1cb692cbc0344  /Volumes/A002/A002/A002_01271826_C002.braw
+[14:49:21] d2f690d82f8a24d847c318d422dad3c9  /Volumes/A002/A002/A002_01271832_C003.braw
+[14:49:34] fd83d4b70a56aca5bb0b07cabc4679ee  /Volumes/A002/A002/A002_01271832_C004.braw
+[14:49:45] fd4154e398ab11d811e92a43d174ff92  /Volumes/A002/A002/A002_01271838_C005.braw
+[14:49:55] 144c3eef691f46a6c71bfd4bc2d1e7e2  /Volumes/A002/A002/A002_01271842_C006.braw
+[14:50:06] 00eface30da33fb53d83be58bac3af60  /Volumes/A002/A002/A002_01271847_C007.braw
+[14:50:17] 33f104c2ee1f5941e2dc45a023e76301  /Volumes/A002/A002/A002_01271852_C008.braw
+[14:50:28] 6115ed4dbe91bb004a18b737057d36ff  /Volumes/A002/A002/A002_01271856_C009.braw
+[14:50:40] e8a5bead3b5f5d6009efd501670f9774  /Volumes/A002/A002/A002_01271902_C010.braw
+[14:50:41]       [DEBUG] Hash list saved: /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/hash_debug_A002_C27A402D.txt
+[14:50:41] 9d8d40332ad8c1be8d070029fa7a6cbe  /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/xxhsum_temp_E9E383D6-39B7-4E45-B3EE-CED61F2D9507.txt
+[14:50:41]       [DEBUG] Final hash: 9d8d40332ad8c1be8d070029fa7a6cbe
+[14:50:41]       Source hash: 9d8d40332ad8c1be...
+[14:50:41]    🔵 Master Copy CLI (Deep Verify)
+[14:50:41]    🔵 Running Master Copy CLI (Deep Verify)...
+[14:50:41] ╔══════════════════════════════════════════════════════════╗
+[14:50:41] ║              Master Copy CLI (v0.8.0-beta)                    ║
+[14:50:41] ╠══════════════════════════════════════════════════════════╣
+[14:50:41] ║  Usage: MasterCopyCLI <source> <destination>             ║
+[14:50:41] ║                                                          ║
+[14:50:41] ║  Options:                                                ║
+[14:50:41] ║    --fast           Fast Copy mode (no verification)     ║
+[14:50:41] ║    --md5            Use MD5 instead of xxHash128         ║
+[14:50:41] ║    --concurrency N  Set parallel copy count (1-8)        ║
+[14:50:41] ║    --disk ssd|hdd   Force disk mode (default: auto)      ║
+[14:50:41] ║    --no-retry       Disable auto retry on failure        ║
+[14:50:41] ║    --help           Show this help                       ║
+[14:50:41] ╚══════════════════════════════════════════════════════════╝
+[14:50:41] 
+[14:50:41] 📋 Copy Configuration:
+[14:50:41]    Source:      /Volumes/A002/A002
+[14:50:41]    Destination: /Volumes/A_SSD_2TB/DebugTest_T2_set2_mastercopy
+[14:50:41]    Mode:        Verified
+[14:50:41]    Hash:        xxHash128
+[14:50:41]    Disk:        🟢 SSD detected (Auto Detect)
+[14:50:41]    Concurrency: 4 parallel
+[14:50:41]    Retry:       3 attempts
+[14:50:41] 
+[14:52:37] 
+[14:52:37] 
+[14:52:38] ════════════════════════════════════════════════════════════
+[14:52:38] ✅ Copy Completed Successfully!
+[14:52:38] ════════════════════════════════════════════════════════════
+[14:52:38] 
+[14:52:38]    📊 Summary:
+[14:52:38]       Files:     10
+[14:52:38]       Total:     141.4 GB
+[14:52:38]       Duration:  116.88 seconds
+[14:52:38]       Speed:     1210.0 MB/s
+[14:52:38]       MHL:       master_copy_2026-01-31T05-52-37Z.mhl
+[14:52:38]       Verified:  ✅ All files verified
+[14:52:38] 
+[14:52:38]       Duration: 116.92s
+[14:52:38]       Speed: 1153.6 MB/s
+[14:52:38]       Verifying with xxhsum...
+[14:52:38]       [DEBUG] Skipped MHL: master_copy_2026-01-31T05-52-37Z.mhl
+[14:52:38]       [DEBUG] Folder: /Volumes/A_SSD_2TB/DebugTest_T2_set2_mastercopy
+[14:52:38]       [DEBUG] Total files: 10, Skipped MHL: 1, Skipped hidden: 0
+[14:52:38]       [DEBUG] First files: A002/A002_01271819_C001.braw, A002/A002_01271826_C002.braw, A002/A002_01271832_C003.braw
+[14:52:38]       [DEBUG] Last files: A002/A002_01271852_C008.braw, A002/A002_01271856_C009.braw, A002/A002_01271902_C010.braw
+[14:52:43] 40b536cfa96c2a601d70f403a3f6b856  /Volumes/A_SSD_2TB/DebugTest_T2_set2_mastercopy/A002/A002_01271819_C001.braw
+[14:52:48] d3324dd4f6ac98db88c1cb692cbc0344  /Volumes/A_SSD_2TB/DebugTest_T2_set2_mastercopy/A002/A002_01271826_C002.braw
+[14:52:48] d2f690d82f8a24d847c318d422dad3c9  /Volumes/A_SSD_2TB/DebugTest_T2_set2_mastercopy/A002/A002_01271832_C003.braw
+[14:52:54] fd83d4b70a56aca5bb0b07cabc4679ee  /Volumes/A_SSD_2TB/DebugTest_T2_set2_mastercopy/A002/A002_01271832_C004.braw
+[14:52:59] fd4154e398ab11d811e92a43d174ff92  /Volumes/A_SSD_2TB/DebugTest_T2_set2_mastercopy/A002/A002_01271838_C005.braw
+[14:53:03] 144c3eef691f46a6c71bfd4bc2d1e7e2  /Volumes/A_SSD_2TB/DebugTest_T2_set2_mastercopy/A002/A002_01271842_C006.braw
+[14:53:08] 00eface30da33fb53d83be58bac3af60  /Volumes/A_SSD_2TB/DebugTest_T2_set2_mastercopy/A002/A002_01271847_C007.braw
+[14:53:13] 33f104c2ee1f5941e2dc45a023e76301  /Volumes/A_SSD_2TB/DebugTest_T2_set2_mastercopy/A002/A002_01271852_C008.braw
+[14:53:18] 6115ed4dbe91bb004a18b737057d36ff  /Volumes/A_SSD_2TB/DebugTest_T2_set2_mastercopy/A002/A002_01271856_C009.braw
+[14:53:23] e8a5bead3b5f5d6009efd501670f9774  /Volumes/A_SSD_2TB/DebugTest_T2_set2_mastercopy/A002/A002_01271902_C010.braw
+[14:53:23]       [DEBUG] Hash list saved: /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/hash_debug_DebugTest_T2_set2_mastercopy_3BA0F97E.txt
+[14:53:23] 9d8d40332ad8c1be8d070029fa7a6cbe  /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/xxhsum_temp_D88A17A8-D157-4781-8336-211D81849F72.txt
+[14:53:23]       [DEBUG] Final hash: 9d8d40332ad8c1be8d070029fa7a6cbe
+[14:53:23]       ✅ Hash match (xxhsum)
+[14:53:23]       🗑️  Cleaning up Master Copy destination...
+[14:53:24]       💾 Releasing memory cache...
+[14:53:27]    🟡 rsync
+[14:53:27]    🟡 Running rsync...
+[15:15:26]       Duration: 1319.19s
+[15:15:26]       Speed: 102.2 MB/s
+[15:15:26]       Verifying with xxhsum...
+[15:15:26]       [DEBUG] Folder: /Volumes/A_SSD_2TB/DebugTest_T2_set2_rsync
+[15:15:26]       [DEBUG] Total files: 10, Skipped MHL: 0, Skipped hidden: 1
+[15:15:26]       [DEBUG] First files: A002/A002_01271819_C001.braw, A002/A002_01271826_C002.braw, A002/A002_01271832_C003.braw
+[15:15:26]       [DEBUG] Last files: A002/A002_01271852_C008.braw, A002/A002_01271856_C009.braw, A002/A002_01271902_C010.braw
+[15:15:32] 40b536cfa96c2a601d70f403a3f6b856  /Volumes/A_SSD_2TB/DebugTest_T2_set2_rsync/A002/A002_01271819_C001.braw
+[15:15:37] d3324dd4f6ac98db88c1cb692cbc0344  /Volumes/A_SSD_2TB/DebugTest_T2_set2_rsync/A002/A002_01271826_C002.braw
+[15:15:37] d2f690d82f8a24d847c318d422dad3c9  /Volumes/A_SSD_2TB/DebugTest_T2_set2_rsync/A002/A002_01271832_C003.braw
+[15:15:43] fd83d4b70a56aca5bb0b07cabc4679ee  /Volumes/A_SSD_2TB/DebugTest_T2_set2_rsync/A002/A002_01271832_C004.braw
+[15:15:48] fd4154e398ab11d811e92a43d174ff92  /Volumes/A_SSD_2TB/DebugTest_T2_set2_rsync/A002/A002_01271838_C005.braw
+[15:15:52] 144c3eef691f46a6c71bfd4bc2d1e7e2  /Volumes/A_SSD_2TB/DebugTest_T2_set2_rsync/A002/A002_01271842_C006.braw
+[15:15:57] 00eface30da33fb53d83be58bac3af60  /Volumes/A_SSD_2TB/DebugTest_T2_set2_rsync/A002/A002_01271847_C007.braw
+[15:16:02] 33f104c2ee1f5941e2dc45a023e76301  /Volumes/A_SSD_2TB/DebugTest_T2_set2_rsync/A002/A002_01271852_C008.braw
+[15:16:07] 6115ed4dbe91bb004a18b737057d36ff  /Volumes/A_SSD_2TB/DebugTest_T2_set2_rsync/A002/A002_01271856_C009.braw
+[15:16:12] e8a5bead3b5f5d6009efd501670f9774  /Volumes/A_SSD_2TB/DebugTest_T2_set2_rsync/A002/A002_01271902_C010.braw
+[15:16:12]       [DEBUG] Hash list saved: /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/hash_debug_DebugTest_T2_set2_rsync_20F1CBA6.txt
+[15:16:12] 9d8d40332ad8c1be8d070029fa7a6cbe  /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/xxhsum_temp_2E0C5519-D09A-4FCA-BCB6-1DCB45509D88.txt
+[15:16:12]       [DEBUG] Final hash: 9d8d40332ad8c1be8d070029fa7a6cbe
+[15:16:12]       ✅ Hash match (xxhsum) - verification took 46.08s
+[15:16:12]       🗑️  Cleaning up rsync destination...
+[15:16:13]       💾 Releasing memory cache...
+[15:16:16]    🟢 cp
+[15:16:16]    🟢 Running /bin/cp...
+[15:18:15]       Duration: 118.41s
+[15:18:15]       Speed: 1139.0 MB/s
+[15:18:15]       Verifying with xxhsum...
+[15:18:15]       [DEBUG] Folder: /Volumes/A_SSD_2TB/DebugTest_T2_set2_cp
+[15:18:15]       [DEBUG] Total files: 10, Skipped MHL: 0, Skipped hidden: 1
+[15:18:15]       [DEBUG] First files: A002/A002_01271819_C001.braw, A002/A002_01271826_C002.braw, A002/A002_01271832_C003.braw
+[15:18:15]       [DEBUG] Last files: A002/A002_01271852_C008.braw, A002/A002_01271856_C009.braw, A002/A002_01271902_C010.braw
+[15:18:20] 40b536cfa96c2a601d70f403a3f6b856  /Volumes/A_SSD_2TB/DebugTest_T2_set2_cp/A002/A002_01271819_C001.braw
+[15:18:25] d3324dd4f6ac98db88c1cb692cbc0344  /Volumes/A_SSD_2TB/DebugTest_T2_set2_cp/A002/A002_01271826_C002.braw
+[15:18:26] d2f690d82f8a24d847c318d422dad3c9  /Volumes/A_SSD_2TB/DebugTest_T2_set2_cp/A002/A002_01271832_C003.braw
+[15:18:31] fd83d4b70a56aca5bb0b07cabc4679ee  /Volumes/A_SSD_2TB/DebugTest_T2_set2_cp/A002/A002_01271832_C004.braw
+[15:18:36] fd4154e398ab11d811e92a43d174ff92  /Volumes/A_SSD_2TB/DebugTest_T2_set2_cp/A002/A002_01271838_C005.braw
+[15:18:41] 144c3eef691f46a6c71bfd4bc2d1e7e2  /Volumes/A_SSD_2TB/DebugTest_T2_set2_cp/A002/A002_01271842_C006.braw
+[15:18:45] 00eface30da33fb53d83be58bac3af60  /Volumes/A_SSD_2TB/DebugTest_T2_set2_cp/A002/A002_01271847_C007.braw
+[15:18:50] 33f104c2ee1f5941e2dc45a023e76301  /Volumes/A_SSD_2TB/DebugTest_T2_set2_cp/A002/A002_01271852_C008.braw
+[15:18:56] 6115ed4dbe91bb004a18b737057d36ff  /Volumes/A_SSD_2TB/DebugTest_T2_set2_cp/A002/A002_01271856_C009.braw
+[15:19:01] e8a5bead3b5f5d6009efd501670f9774  /Volumes/A_SSD_2TB/DebugTest_T2_set2_cp/A002/A002_01271902_C010.braw
+[15:19:01]       [DEBUG] Hash list saved: /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/hash_debug_DebugTest_T2_set2_cp_D04E9999.txt
+[15:19:01] 9d8d40332ad8c1be8d070029fa7a6cbe  /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/xxhsum_temp_9A59DBFA-8C3F-418E-A4D3-52753C014430.txt
+[15:19:01]       [DEBUG] Final hash: 9d8d40332ad8c1be8d070029fa7a6cbe
+[15:19:01]       ✅ Hash match (xxhsum) - verification took 46.35s
+[15:19:01]       🗑️  Cleaning up cp destination...
+[15:19:02]       💾 Releasing memory cache...
+[15:19:05]    ✅ 3/3 tools succeeded
+[15:19:05]    ✅ Set 2 PASSED
+[15:19:05] 
+▶️  Set 3/3
+[15:19:05]    Collecting tool versions...
+[15:19:08]       Master Copy: 0.8.0-beta
+[15:19:08]          Engine: N/A
+[15:19:08]          CLI:    N/A
+[15:19:08]          App:    N/A
+[15:19:08]       rsync: rsync  version 2.6.9  protocol version 29
+[15:19:08]       cp: BSD cp
+[15:19:08]       xxhsum: xxhsum 0.8.3 by Yann Collet 
+[15:19:08]    Computing source hash (xxhsum)...
+[15:19:08]       [DEBUG] Folder: /Volumes/A002/A002
+[15:19:08]       [DEBUG] Total files: 10, Skipped MHL: 0, Skipped hidden: 1
+[15:19:08]       [DEBUG] First files: A002_01271819_C001.braw, A002_01271826_C002.braw, A002_01271832_C003.braw
+[15:19:08]       [DEBUG] Last files: A002_01271852_C008.braw, A002_01271856_C009.braw, A002_01271902_C010.braw
+[15:19:20] 40b536cfa96c2a601d70f403a3f6b856  /Volumes/A002/A002/A002_01271819_C001.braw
+[15:19:33] d3324dd4f6ac98db88c1cb692cbc0344  /Volumes/A002/A002/A002_01271826_C002.braw
+[15:19:33] d2f690d82f8a24d847c318d422dad3c9  /Volumes/A002/A002/A002_01271832_C003.braw
+[15:19:46] fd83d4b70a56aca5bb0b07cabc4679ee  /Volumes/A002/A002/A002_01271832_C004.braw
+[15:19:57] fd4154e398ab11d811e92a43d174ff92  /Volumes/A002/A002/A002_01271838_C005.braw
+[15:20:07] 144c3eef691f46a6c71bfd4bc2d1e7e2  /Volumes/A002/A002/A002_01271842_C006.braw
+[15:20:18] 00eface30da33fb53d83be58bac3af60  /Volumes/A002/A002/A002_01271847_C007.braw
+[15:20:29] 33f104c2ee1f5941e2dc45a023e76301  /Volumes/A002/A002/A002_01271852_C008.braw
+[15:20:40] 6115ed4dbe91bb004a18b737057d36ff  /Volumes/A002/A002/A002_01271856_C009.braw
+[15:20:53] e8a5bead3b5f5d6009efd501670f9774  /Volumes/A002/A002/A002_01271902_C010.braw
+[15:20:53]       [DEBUG] Hash list saved: /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/hash_debug_A002_5CC86124.txt
+[15:20:53] 9d8d40332ad8c1be8d070029fa7a6cbe  /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/xxhsum_temp_F0A7C2AE-AEA0-4D34-9D73-10F72E593B88.txt
+[15:20:53]       [DEBUG] Final hash: 9d8d40332ad8c1be8d070029fa7a6cbe
+[15:20:53]       Source hash: 9d8d40332ad8c1be...
+[15:20:53]    🔵 Master Copy CLI (Deep Verify)
+[15:20:53]    🔵 Running Master Copy CLI (Deep Verify)...
+[15:20:53] ╔══════════════════════════════════════════════════════════╗
+[15:20:53] ║              Master Copy CLI (v0.8.0-beta)                    ║
+[15:20:53] ╠══════════════════════════════════════════════════════════╣
+[15:20:53] ║  Usage: MasterCopyCLI <source> <destination>             ║
+[15:20:53] ║                                                          ║
+[15:20:53] ║  Options:                                                ║
+[15:20:53] ║    --fast           Fast Copy mode (no verification)     ║
+[15:20:53] ║    --md5            Use MD5 instead of xxHash128         ║
+[15:20:53] ║    --concurrency N  Set parallel copy count (1-8)        ║
+[15:20:53] ║    --disk ssd|hdd   Force disk mode (default: auto)      ║
+[15:20:53] ║    --no-retry       Disable auto retry on failure        ║
+[15:20:53] ║    --help           Show this help                       ║
+[15:20:53] ╚══════════════════════════════════════════════════════════╝
+[15:20:53] 
+[15:20:53] 📋 Copy Configuration:
+[15:20:53]    Source:      /Volumes/A002/A002
+[15:20:53]    Destination: /Volumes/A_SSD_2TB/DebugTest_T2_set3_mastercopy
+[15:20:53]    Mode:        Verified
+[15:20:53]    Hash:        xxHash128
+[15:20:54]    Disk:        🟢 SSD detected (Auto Detect)
+[15:20:54]    Concurrency: 4 parallel
+[15:20:54]    Retry:       3 attempts
+[15:20:54] 
+[15:22:50] 
+[15:22:50] 
+[15:22:50] ════════════════════════════════════════════════════════════
+[15:22:50] ✅ Copy Completed Successfully!
+[15:22:50] ════════════════════════════════════════════════════════════
+[15:22:50] 
+[15:22:50]    📊 Summary:
+[15:22:50]       Files:     10
+[15:22:50]       Total:     141.4 GB
+[15:22:50]       Duration:  116.74 seconds
+[15:22:50]       Speed:     1211.4 MB/s
+[15:22:50]       MHL:       master_copy_2026-01-31T06-22-50Z.mhl
+[15:22:50]       Verified:  ✅ All files verified
+[15:22:50] 
+[15:22:50]       Duration: 116.77s
+[15:22:50]       Speed: 1155.0 MB/s
+[15:22:50]       Verifying with xxhsum...
+[15:22:50]       [DEBUG] Skipped MHL: master_copy_2026-01-31T06-22-50Z.mhl
+[15:22:50]       [DEBUG] Folder: /Volumes/A_SSD_2TB/DebugTest_T2_set3_mastercopy
+[15:22:50]       [DEBUG] Total files: 10, Skipped MHL: 1, Skipped hidden: 0
+[15:22:50]       [DEBUG] First files: A002/A002_01271819_C001.braw, A002/A002_01271826_C002.braw, A002/A002_01271832_C003.braw
+[15:22:50]       [DEBUG] Last files: A002/A002_01271852_C008.braw, A002/A002_01271856_C009.braw, A002/A002_01271902_C010.braw
+[15:22:55] 40b536cfa96c2a601d70f403a3f6b856  /Volumes/A_SSD_2TB/DebugTest_T2_set3_mastercopy/A002/A002_01271819_C001.braw
+[15:23:00] d3324dd4f6ac98db88c1cb692cbc0344  /Volumes/A_SSD_2TB/DebugTest_T2_set3_mastercopy/A002/A002_01271826_C002.braw
+[15:23:01] d2f690d82f8a24d847c318d422dad3c9  /Volumes/A_SSD_2TB/DebugTest_T2_set3_mastercopy/A002/A002_01271832_C003.braw
+[15:23:06] fd83d4b70a56aca5bb0b07cabc4679ee  /Volumes/A_SSD_2TB/DebugTest_T2_set3_mastercopy/A002/A002_01271832_C004.braw
+[15:23:11] fd4154e398ab11d811e92a43d174ff92  /Volumes/A_SSD_2TB/DebugTest_T2_set3_mastercopy/A002/A002_01271838_C005.braw
+[15:23:16] 144c3eef691f46a6c71bfd4bc2d1e7e2  /Volumes/A_SSD_2TB/DebugTest_T2_set3_mastercopy/A002/A002_01271842_C006.braw
+[15:23:21] 00eface30da33fb53d83be58bac3af60  /Volumes/A_SSD_2TB/DebugTest_T2_set3_mastercopy/A002/A002_01271847_C007.braw
+[15:23:25] 33f104c2ee1f5941e2dc45a023e76301  /Volumes/A_SSD_2TB/DebugTest_T2_set3_mastercopy/A002/A002_01271852_C008.braw
+[15:23:31] 6115ed4dbe91bb004a18b737057d36ff  /Volumes/A_SSD_2TB/DebugTest_T2_set3_mastercopy/A002/A002_01271856_C009.braw
+[15:23:36] e8a5bead3b5f5d6009efd501670f9774  /Volumes/A_SSD_2TB/DebugTest_T2_set3_mastercopy/A002/A002_01271902_C010.braw
+[15:23:36]       [DEBUG] Hash list saved: /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/hash_debug_DebugTest_T2_set3_mastercopy_EC0209B3.txt
+[15:23:36] 9d8d40332ad8c1be8d070029fa7a6cbe  /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/xxhsum_temp_4C59E2B3-7948-4D64-A90E-406367E975D8.txt
+[15:23:36]       [DEBUG] Final hash: 9d8d40332ad8c1be8d070029fa7a6cbe
+[15:23:36]       ✅ Hash match (xxhsum)
+[15:23:36]       🗑️  Cleaning up Master Copy destination...
+[15:23:37]       💾 Releasing memory cache...
+[15:23:40]    🟡 rsync
+[15:23:40]    🟡 Running rsync...
+[15:45:18]       Duration: 1297.59s
+[15:45:18]       Speed: 103.9 MB/s
+[15:45:18]       Verifying with xxhsum...
+[15:45:18]       [DEBUG] Folder: /Volumes/A_SSD_2TB/DebugTest_T2_set3_rsync
+[15:45:18]       [DEBUG] Total files: 10, Skipped MHL: 0, Skipped hidden: 1
+[15:45:18]       [DEBUG] First files: A002/A002_01271819_C001.braw, A002/A002_01271826_C002.braw, A002/A002_01271832_C003.braw
+[15:45:18]       [DEBUG] Last files: A002/A002_01271852_C008.braw, A002/A002_01271856_C009.braw, A002/A002_01271902_C010.braw
+[15:45:23] 40b536cfa96c2a601d70f403a3f6b856  /Volumes/A_SSD_2TB/DebugTest_T2_set3_rsync/A002/A002_01271819_C001.braw
+[15:45:28] d3324dd4f6ac98db88c1cb692cbc0344  /Volumes/A_SSD_2TB/DebugTest_T2_set3_rsync/A002/A002_01271826_C002.braw
+[15:45:29] d2f690d82f8a24d847c318d422dad3c9  /Volumes/A_SSD_2TB/DebugTest_T2_set3_rsync/A002/A002_01271832_C003.braw
+[15:45:34] fd83d4b70a56aca5bb0b07cabc4679ee  /Volumes/A_SSD_2TB/DebugTest_T2_set3_rsync/A002/A002_01271832_C004.braw
+[15:45:39] fd4154e398ab11d811e92a43d174ff92  /Volumes/A_SSD_2TB/DebugTest_T2_set3_rsync/A002/A002_01271838_C005.braw
+[15:45:43] 144c3eef691f46a6c71bfd4bc2d1e7e2  /Volumes/A_SSD_2TB/DebugTest_T2_set3_rsync/A002/A002_01271842_C006.braw
+[15:45:48] 00eface30da33fb53d83be58bac3af60  /Volumes/A_SSD_2TB/DebugTest_T2_set3_rsync/A002/A002_01271847_C007.braw
+[15:45:53] 33f104c2ee1f5941e2dc45a023e76301  /Volumes/A_SSD_2TB/DebugTest_T2_set3_rsync/A002/A002_01271852_C008.braw
+[15:45:58] 6115ed4dbe91bb004a18b737057d36ff  /Volumes/A_SSD_2TB/DebugTest_T2_set3_rsync/A002/A002_01271856_C009.braw
+[15:46:03] e8a5bead3b5f5d6009efd501670f9774  /Volumes/A_SSD_2TB/DebugTest_T2_set3_rsync/A002/A002_01271902_C010.braw
+[15:46:03]       [DEBUG] Hash list saved: /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/hash_debug_DebugTest_T2_set3_rsync_EFFB22CF.txt
+[15:46:03] 9d8d40332ad8c1be8d070029fa7a6cbe  /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/xxhsum_temp_69946802-4E76-4E73-B84C-49D65A32D5DD.txt
+[15:46:03]       [DEBUG] Final hash: 9d8d40332ad8c1be8d070029fa7a6cbe
+[15:46:03]       ✅ Hash match (xxhsum) - verification took 45.55s
+[15:46:03]       🗑️  Cleaning up rsync destination...
+[15:46:04]       💾 Releasing memory cache...
+[15:46:07]    🟢 cp
+[15:46:07]    🟢 Running /bin/cp...
+[15:48:03]       Duration: 115.81s
+[15:48:03]       Speed: 1164.6 MB/s
+[15:48:03]       Verifying with xxhsum...
+[15:48:03]       [DEBUG] Folder: /Volumes/A_SSD_2TB/DebugTest_T2_set3_cp
+[15:48:03]       [DEBUG] Total files: 10, Skipped MHL: 0, Skipped hidden: 1
+[15:48:03]       [DEBUG] First files: A002/A002_01271819_C001.braw, A002/A002_01271826_C002.braw, A002/A002_01271832_C003.braw
+[15:48:03]       [DEBUG] Last files: A002/A002_01271852_C008.braw, A002/A002_01271856_C009.braw, A002/A002_01271902_C010.braw
+[15:48:08] 40b536cfa96c2a601d70f403a3f6b856  /Volumes/A_SSD_2TB/DebugTest_T2_set3_cp/A002/A002_01271819_C001.braw
+[15:48:14] d3324dd4f6ac98db88c1cb692cbc0344  /Volumes/A_SSD_2TB/DebugTest_T2_set3_cp/A002/A002_01271826_C002.braw
+[15:48:14] d2f690d82f8a24d847c318d422dad3c9  /Volumes/A_SSD_2TB/DebugTest_T2_set3_cp/A002/A002_01271832_C003.braw
+[15:48:19] fd83d4b70a56aca5bb0b07cabc4679ee  /Volumes/A_SSD_2TB/DebugTest_T2_set3_cp/A002/A002_01271832_C004.braw
+[15:48:24] fd4154e398ab11d811e92a43d174ff92  /Volumes/A_SSD_2TB/DebugTest_T2_set3_cp/A002/A002_01271838_C005.braw
+[15:48:29] 144c3eef691f46a6c71bfd4bc2d1e7e2  /Volumes/A_SSD_2TB/DebugTest_T2_set3_cp/A002/A002_01271842_C006.braw
+[15:48:33] 00eface30da33fb53d83be58bac3af60  /Volumes/A_SSD_2TB/DebugTest_T2_set3_cp/A002/A002_01271847_C007.braw
+[15:48:38] 33f104c2ee1f5941e2dc45a023e76301  /Volumes/A_SSD_2TB/DebugTest_T2_set3_cp/A002/A002_01271852_C008.braw
+[15:48:43] 6115ed4dbe91bb004a18b737057d36ff  /Volumes/A_SSD_2TB/DebugTest_T2_set3_cp/A002/A002_01271856_C009.braw
+[15:48:48] e8a5bead3b5f5d6009efd501670f9774  /Volumes/A_SSD_2TB/DebugTest_T2_set3_cp/A002/A002_01271902_C010.braw
+[15:48:48]       [DEBUG] Hash list saved: /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/hash_debug_DebugTest_T2_set3_cp_9566DDA8.txt
+[15:48:48] 9d8d40332ad8c1be8d070029fa7a6cbe  /var/folders/t_/v7qbh_d15tq_6jk8j43dv5km0000gn/T/xxhsum_temp_889D570B-9A21-4F58-B927-1053B5FF3A51.txt
+[15:48:48]       [DEBUG] Final hash: 9d8d40332ad8c1be8d070029fa7a6cbe
+[15:48:48]       ✅ Hash match (xxhsum) - verification took 45.41s
+[15:48:48]       🗑️  Cleaning up cp destination...
+[15:48:49]       💾 Releasing memory cache...
+[15:48:52]    ✅ 3/3 tools succeeded
+[15:48:52]    ✅ Set 3 PASSED
+[15:48:52] 
+🏁 T2 Audit Mode completed
+[15:48:52]    All sets passed: ✅
+[15:48:52] 
+================================================================================
+[15:48:52] T2 AUDIT MODE SUMMARY
+[15:48:52] ================================================================================
+[15:48:52] 
+[15:48:52] DEBUG: Benchmarks count: 9
+[15:48:52] Set       Tool                          Duration (s)   Speed (MB/s)
+[15:48:52] --------------------------------------------------------------------------------
+[15:48:52] 1         Master Copy CLI               149.55         901.9          
+[15:48:52] 1         rsync                         1315.14        102.6          
+[15:48:52] 1         cp                            118.35         1139.6         
+[15:48:52] 2         Master Copy CLI               116.92         1153.6         
+[15:48:52] 2         rsync                         1319.19        102.2          
+[15:48:52] 2         cp                            118.41         1139.0         
+[15:48:52] 3         Master Copy CLI               116.77         1155.0         
+[15:48:52] 3         rsync                         1297.59        103.9          
+[15:48:52] 3         cp                            115.81         1164.6         
+[15:48:52] ================================================================================
+[15:48:52] 
+AVERAGES:
+[15:48:52] Master Copy CLI               127.74         1070.2         
+[15:48:52] rsync                         1310.64        102.9          
+[15:48:52] cp                            117.52         1147.8         
+[15:48:52] ================================================================================
+[15:48:52] 
+🔐 Generating signed audit report...
+[15:48:53]    ✅ Signed report saved: T2_audit_report_T2-DB50C207.json
+[15:48:53]    Report ID: T2-DB50C207
+[15:48:53]    Signature: 6a6775df07cff21f...
+[15:48:53]    Signature verification: ✅ VALID
+[15:48:53] 
+📦 Exporting evidence for GitHub...
